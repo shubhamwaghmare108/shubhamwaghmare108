@@ -123,7 +123,7 @@ Passionate about building real-world data solutions using Python, SQL, Power BI,
 
 ## 💼 LinkedIn
 
-* [LinkedIn](https://www.linkedin.com/in/shubham-waghamare/))
+* [LinkedIn](https://www.linkedin.com/in/shubham-waghamare/)
 
 
 ---

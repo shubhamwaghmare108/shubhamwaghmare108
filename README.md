@@ -1,144 +1,178 @@
 # Hi 👋, I'm Shubham Waghmare
 
-## 🚀 Data Analyst | Aspiring Data Engineer | Python Developer
+## 🚀 Data Engineer | Python Developer | Data & AI Systems Builder
 
-Passionate about building real-world data solutions using Python, SQL, Power BI, ETL pipelines, and AI/ML. I enjoy transforming raw data into meaningful insights and building scalable backend systems.
+I build practical software around **data, machine learning, and automation**—from SQL and analytics pipelines to backend APIs, NLP applications, computer-vision systems, and developer tools.
 
----
+My focus is not just on using a library or training a model. I like understanding **how the pieces work together**: data flow, database design, application architecture, model behavior, testing, debugging, CI/CD, and deployment.
 
-# 🌟 About Me
-
-* 🔭 Currently working on **Enterprise-grade ETL & Analytics Projects**
-* 🌱 Learning **Data Engineering, AI/ML, Apache Spark, Hadoop, and Airflow**
-* 💻 Building projects using **Python, FastAPI, MySQL, Power BI, and Docker**
-* 📊 Interested in **Data Warehousing, ETL Pipelines, CDC, and Analytics Engineering**
-* 🎯 Goal: Become a **Data Engineer & Technical Trainer**
-* ⚡ Fun fact: I love building projects from scratch and understanding how systems work internally.
+I work primarily with **Python and SQL**, and I enjoy turning ideas into working, maintainable projects.
 
 ---
 
-# 🛠️ Tech Stack
+## 🧭 What I Build
 
-## 👨‍💻 Programming Languages
+### 📊 Data Engineering & Analytics
+- ETL and ELT pipelines
+- Incremental data loading
+- Batch tracking and validation
+- SCD Type 2 and data warehousing concepts
+- SQL data modeling
+- MySQL and relational databases
+- Power BI, Power Query, and DAX
+- Analytics and reporting workflows
 
-* Python
-* SQL
+### 🤖 Machine Learning & AI
+- Classical machine learning with scikit-learn
+- NLP applications and LLM-powered workflows
+- Machine-learning project pipelines
+- Deep learning experimentation
+- Computer vision and object detection
+- Person re-identification and multi-object tracking
+- Model evaluation, debugging, and optimization
 
-## 🗄️ Databases
+### 🧩 Backend & Software Engineering
+- Python application architecture
+- FastAPI and Flask
+- REST APIs
+- SQLAlchemy
+- Configuration and environment management
+- Logging, testing, and error handling
+- Docker and Linux/WSL development
 
-* MySQL
-* SQLite
-
-## 📊 Data Analytics & BI
-
-* Power BI
-* Power Query
-* DAX
-* Excel
-
-## ⚙️ Data Engineering Tools
-
-* Apache Spark
-* Hadoop
-* Apache Airflow
-* Docker
-* WSL2
-
-## 🌐 Backend & APIs
-
-* FastAPI
-* Flask
-* REST APIs
-
-## 🤖 AI / ML
-
-* Scikit-learn
-* Pandas
-* NumPy
-* Matplotlib
-
-## 🔧 Tools & Platforms
-
-* Git & GitHub
-* VS Code
-* Linux / WSL
+### 🛠️ Developer & Teaching Tools
+I also enjoy building tools that make technical concepts easier to understand. One example is **Git Tree Animator**, an interactive simulator that visualizes commits, branches, HEAD, staging, working-tree changes, reset, merge, rebase, cherry-pick, stash, remotes, reflog, and other Git state transitions.
 
 ---
 
-# 📂 Featured Projects
+## ⭐ Featured Projects
 
-## 📊 Enterprise Education Platform
+### 🧠 NLP Database Query Assistant
+An application that lets users ask database questions in natural language and turns them into validated SQL.
 
-* Enterprise-grade education management platform
-* MySQL schema design
-* ETL pipelines for analytics
-* Power BI dashboards
-* AI/ML modules for predictions and insights
+**Highlights**
+- Natural language → SQL using an LLM
+- Dynamic database schema discovery
+- Multiple database-provider support
+- SQL parsing and security validation
+- Read-only query execution
+- Automatic result visualization
+- Query history and structured logging
+- Automated tests and GitHub Actions CI
 
-## 🔄 Folder-Based ETL Pipeline
+🔗 [View Repository](https://github.com/shubhamwaghmare108/nlp_database_query_assistant)
 
-* CSV to MySQL automated pipeline
-* Incremental loading
-* Batch tracking
-* SCD Type 2 implementation
-* Logging and validation system
+### 🌳 Git Tree Animator
+An educational Git simulator built in Python and Streamlit that represents repository state instead of simply displaying a commit graph.
 
-## 📊 Power BI Analytics Projects
+**Highlights**
+- Commits, branches, HEAD, index, and working tree
+- Merge and conflict workflows
+- Rebase and cherry-pick visualization
+- Reset and reflog recovery
+- Remote repository simulation
+- Stash and tags
+- Interactive lessons, quizzes, missions, and state scrubbing
 
-* Interactive dashboards
-* KPI tracking
-* Data modeling
-* DAX calculations
-* Real-world reporting solutions
+🔗 [View Repository](https://github.com/shubhamwaghmare108/git_tree_animator)
 
----
+### 👁️ Computer Vision & Re-Identification
+A continuing computer-vision project exploring person detection, tracking, and identity association.
 
-# 📚 Currently Learning
+**Areas explored**
+- YOLO-based person detection
+- ByteTrack / tracking pipelines
+- OSNet-based re-identification
+- Face-based identity signals
+- Occlusion-aware tracking
+- Gallery management and identity states
+- ONNX inference and performance optimization
 
-* Advanced Data Engineering
-* Distributed Systems
-* Apache Kafka
-* Cloud Technologies
-* Machine Learning Pipelines
-* Data Warehousing Concepts
+### 🧪 ML & MLOps Projects
+I build and maintain end-to-end machine-learning projects covering data preparation, model training, evaluation, testing, deployment, and CI/CD.
 
----
-
-# 🏆 Achievements & Goals
-
-* ✅ Building production-style ETL pipelines
-* ✅ Creating full-stack data projects
-* ✅ Learning enterprise data architecture
-* 🎯 Contributing to open-source projects
-* 🎯 Becoming a Data Engineer
-* 🎯 Teaching Python & Data Technologies
-
----
-
-# 🤝 Connect With Me
-
-## 📧 Email
-
-* [Email](mailto:shubham.c.waghmare@gmail.com)
-
-## 💼 LinkedIn
-
-* [LinkedIn](https://www.linkedin.com/in/shubham-waghamare/)
-
+Projects include:
+- Laptop price prediction
+- Shopper intent / MLOps workflows
+- NLP and sentiment-oriented applications
+- Machine-learning notes, experiments, and reusable learning material
 
 ---
 
-# 💡 Quote
+## 🧰 Tech Stack
 
-> “Data is not just numbers — it tells stories, solves problems, and drives decisions.”
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, SQL |
+| **Data & Analytics** | Pandas, NumPy, Power BI, Power Query, DAX, Excel |
+| **Databases** | MySQL, SQLite, relational databases |
+| **Data Engineering** | ETL/ELT, data warehousing, incremental loads, SCD, CDC concepts |
+| **ML / AI** | Scikit-learn, NLP, LLM applications, Deep Learning, Computer Vision |
+| **Computer Vision** | YOLO, tracking, Re-ID, ONNX |
+| **Backend** | FastAPI, Flask, REST APIs, SQLAlchemy |
+| **Testing & Quality** | pytest, logging, validation, CI/CD |
+| **DevOps & Tools** | Git, GitHub Actions, Docker, VS Code, Linux, WSL2 |
+| **Learning** | Apache Spark, Airflow, Kafka, Hadoop, Cloud, Distributed Systems |
 
 ---
 
-# ⭐ Support
+## 🧠 How I Approach Projects
 
-If you like my projects, consider giving them a ⭐ on GitHub.
+I like working across the full lifecycle:
 
-<!---
-shubhamwaghmare108/shubhamwaghmare108 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Problem → Data → Design → Implementation → Testing → Debugging → Deployment → Improvement**
+
+I pay particular attention to the parts that are easy to overlook:
+- reproducibility
+- clean project structure
+- configuration management
+- database safety
+- test coverage
+- CI failures
+- performance bottlenecks
+- version compatibility
+- deployment constraints
+
+---
+
+## 🎓 Teaching & Knowledge Sharing
+
+I enjoy teaching technical concepts and creating practical learning material around:
+
+- Python
+- SQL
+- Data Science
+- Machine Learning
+- Deep Learning
+- Git & GitHub
+- Data Engineering fundamentals
+
+My goal is to explain not only **what a technology does**, but also **why it works and what happens underneath**.
+
+---
+
+## 📚 Currently Exploring
+
+- Advanced data engineering patterns
+- Apache Spark
+- Apache Airflow
+- Apache Kafka
+- Distributed data systems
+- Cloud data platforms
+- Machine-learning pipelines
+- AI-assisted developer workflows
+- Performance optimization for ML/CV applications
+
+---
+
+## 🤝 Let's Connect
+
+📧 **Email:** [shubham.c.waghmare@gmail.com](mailto:shubham.c.waghmare@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/shubham-waghamare](https://www.linkedin.com/in/shubham-waghamare/)
+
+---
+
+> **I like building systems, understanding how they work, and then making them better.**
+
+⭐ Explore the repositories, experiment with the projects, and feel free to connect.
